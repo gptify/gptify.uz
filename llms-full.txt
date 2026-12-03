@@ -1,0 +1,408 @@
+# GPTify Uzbekistan — To‘liq Ma’lumotlar Katalogi
+
+> O‘zbekistondagi kompaniyalar va mutaxassislar uchun amaliy AI treninglar, konsalting va avtomatlashtirish tizimlari. Berlin va Toshkent yetakchiligi.
+
+English summary: Complete plain-Markdown content catalog of GPTify Uzbekistan (gptify.uz) covering B2B AI consulting, training formats, ecosystem projects, Academy courses, LMS modules, prompt templates, credential verification, and privacy terms.
+
+## 1. Umumiy ma’lumot, narx va ishonch qoidalari
+
+- Rasmiy sayt: https://gptify.uz/
+- Bosh sahifa sarlavhasi: Sun’iy Intellektdan ish va biznesda amaliy foydalaning
+- Hudud va ofislar: Berlin, Germaniya (Bosh ofis) va Toshkent, O‘zbekiston (Rasmiy vakolatxona)
+- Tillar: O‘zbekcha (https://gptify.uz/) va Ruscha (https://gptify.uz/ru/)
+- Bepul va ochiq resurslar: Prompt Ustaxonasi (/prompt-ustaxonasi/), LMS platformasidagi ochiq kurslar (/app/ — hamjamiyat uchun bepul ochiq kirish), hamda sertifikat verifikatsiya reyestri (/verify/).
+- Pullik B2B xizmatlar: Korporativ AI treninglar, AI strategiya va audit, avtonom AI agentlar ishlab chiqish, Toshkentdagi ofisda 2 kunlik jonli vorkshoplar hamda 1 yillik korporativ LMS litsenziyasi shartnoma va individual taklif asosida taqdim etiladi (ochiq qat’iy tarif e’lon qilinmagan).
+- Hamkorlik (Affiliate / Sponsored) shaffofligi: Saytda reklama yoki hamkorlik komissiyasi olinadigan affiliate havolalar joylashtirilmagan. AINoma mustaqil hamkor media nashri, Cubeo AI esa xalqaro texnologik hamkor platforma sifatida ko‘rsatilgan.
+- Sertifikat maqomi: GPTify Academy sertifikatlari davlat oliy ta’lim diplomi emas, balki xususiy amaliy malaka hujjati bo‘lib, QR-kod va seriya raqami orqali /verify/ sahifasida tekshiriladi.
+
+### Rahbariyat va ekspertlar
+
+#### Shukhrat Iskandarov
+- GPTify (Berlin) — Asoschi (Founder)
+- Cubeo AI (Yevropa) — Hammuassis (Co-founder)
+- CCI (AQSh) — Yevropa rahbari & AI eksperti
+- Korn Ferry & Vencon — xalqaro B2B savdo va AI boshqaruvi
+- Magistr (Master of Arts) — Berlin Iqtisodiyot va Huquq maktabi (2010–2012)
+- AQShda o‘qish — Xalqaro almashinuv dasturi (Exchange Student)
+
+#### Davlatbek Iskandarov
+- GPTify Uzbekistan — Bosh Ilmiy & AI Eksperti
+- AI Konsalting & Avtomatlashtirish — Amaliy AI mutaxassisi
+- TDIU — Katta o‘qituvchi (2012–2026, ko‘p yillik ilmiy va pedagogik tajriba)
+- O‘zMU — PhD tadqiqotchisi va sun’iy intellekt ilmiy izlanuvchisi
+- Magistr (2010–2012) — Andijon Davlat Universiteti (Matematik mantiq va algebra)
+- O‘zbekiston Milliy Universiteti — PhD ilmiy tadqiqot yo‘nalishi
+
+#### George Calceo (Xalqaro hamkor)
+- Ma’lumot: ko‘p yillik SaaS va AI tajribasi. No-code AI arxitekturasi va agentlar tizimlari eksperti.
+
+#### Chris Briest (Xalqaro hamkor)
+- Ma’lumot: ko‘p yillik AQSh va Yevropa bozorlarida GTM va korporativ boshqaruv tajribasi. Biznes AI transformatsiyasi maslahatchisi.
+
+## 2. B2B AI xizmatlari va o‘quv formatlari
+
+Manba sahifasi: https://gptify.uz/ai-trening-va-yechimlar/
+
+### 1. AI Treninglari (Akademiya)
+- Narx va format: Pullik B2B xizmat (shartnoma va individual murojaat asosida)
+- Tavsifi: Mutaxassislar va jamoalar uchun prompt engineering, savdo jarayonlari va amaliy AI vositalarini o‘rgatuvchi amaliy masterklasslar va bosqichma-bosqich kurslar.
+
+### 2. AI Strategiya & Konsalting
+- Narx va format: Pullik B2B xizmat (shartnoma va individual murojaat asosida)
+- Tavsifi: Takrorlanuvchi biznes jarayonlaringizni audit qilamiz, eng yuqori ROI keltiruvchi sohalarni aniqlaymiz va 90 kunlik amaliy AI yo‘l xaritasini (Roadmap) tuzamiz.
+
+### 3. AI Avtomatlashtirish & Joriy Etish
+- Narx va format: Pullik B2B xizmat (shartnoma va individual murojaat asosida)
+- Tavsifi: Mavjud tizimlaringiz asosida ishlovchi maxsus avtonom AI agentlar, integratsiyalar, CRM ulanishlari va no-code avtomatlashtirilgan tizimlar.
+
+### O‘quv va trening formatlari
+
+- **90 Daqiqalik Masterklass**: Rahbarlar va jamoalar uchun amaliy kirish va eng muhim instrumentlar namoyishi.
+- **Yarim Kunlik Trening**: Bitta aniq bo‘lim (savdo, moliya, marketing yoki ofis) xodimlari uchun amaliy mashg‘ulot.
+- **1 Kunlik Intensiv**: Tayyor ish qurollari, shaxsiy promptlar bazasi va to‘liq amaliy ko‘nikmalar.
+- **4 Haftalik Dastur**: Bosqichma-bosqich o‘rganish, individual amaliyot, uy vazifalari va yakuniy loyiha.
+- **Yopiq Korporativ Dastur**: Tashkilotingizning ichki ma’lumotlari va vazifalariga moslashtirilgan maxsus dastur.
+
+## 3. Sun’iy intellekt loyihalari katalogi
+
+Manba sahifasi: https://gptify.uz/loyihalarimiz/
+
+### ServisBek
+- Kategoriya: Avtoservis va ustaxonalar
+- Holat: Ishlamoqda
+- Yo‘nalishi: Avtoservis va texnik xizmat markazlari uchun CRM va Telegram mini-ilova
+- Tavsifi: Avtoservis, moy almashtirish shoxobchasi va ehtiyot qismlar do‘koni ishini bitta tizimga jamlaydi: har bir avtomobil tarixi, mijozlar bazasi, Telegram orqali buyurtma qabul qilish, SMS va Telegram eslatmalari, xodimlar KPI ko‘rsatkichlari va real vaqtdagi kassa hisoboti.
+- Imkoniyatlar: Telegram mini-ilova, Bulutli CRM, SMS eslatmalar, Moliya va kassa
+- Havola: https://servisbek.uz
+
+### GPTify OS
+- Kategoriya: Avtonom agentlar
+- Holat: Ishlamoqda
+- Yo‘nalishi: B2B jarayonlarni boshqaruvchi ko‘p agentli sun’iy intellekt tizimi
+- Tavsifi: Korxonadagi takrorlanuvchi ishlarni sun’iy intellekt agentlari mustaqil bajaradi: hujjat va shartnomalarni tahlil qiladi, mijozlar bilan birlamchi muloqotni olib boradi, hisobot tuzadi va ma’lumotlarni CRM tizimingizga o‘zi kiritadi.
+- Imkoniyatlar: Ko‘p agentli tizim, Avtonom jarayonlar, FastAPI, B2B integratsiyalar
+- Havola: https://gptify.si/
+
+### MedPro24
+- Kategoriya: Tibbiyot va klinikalar
+- Holat: Tayyor
+- Yo‘nalishi: Klinika va tibbiyot markazlari uchun sun’iy intellekt administratori va CRM
+- Tavsifi: Bemorlarni kunu tun qabulga yozadi, Telegram va WhatsApp’dagi savollarga avtomatik javob beradi, shifokorlar jadvalini muvofiqlashtiradi va qabul oldidan eslatma yuboradi. Natijada bemorlarning qabulga kelmay qolishi kamayadi.
+- Imkoniyatlar: 24/7 bemorlar boti, Qabulga yozish, Shifokorlar jadvali, Klinika CRM
+- Havola: https://gptify.uz/loyihalarimiz/#medpro24
+- Demo so‘rash: https://gptify.uz/?mahsulot=medpro24#gptify-contact
+
+### EduPro24 (BilimOS)
+- Kategoriya: Ta’lim va o‘quv markazlari
+- Holat: Tayyor
+- Yo‘nalishi: O‘quv markazlari va maktablar uchun LMS va moliya CRM
+- Tavsifi: Davomat, guruhlar jadvali va to‘lovlar nazorati bitta platformada. To‘lov muddati yaqinlashganda ota-onalarga avtomatik bildirishnoma boradi, o‘quvchilar test topshiradi, rahbar esa har bir o‘qituvchining dars samaradorligini ko‘rib turadi.
+- Imkoniyatlar: LMS, Davomat nazorati, To‘lovlar boshqaruvi, Ota-onalarga bildirishnoma
+- Havola: https://gptify.uz/loyihalarimiz/#edupro24
+- Demo so‘rash: https://gptify.uz/?mahsulot=edupro24#gptify-contact
+
+### AINoma
+- Kategoriya: Sun’iy intellekt media portali
+- Holat: Ishlamoqda
+- Yo‘nalishi: Sun’iy intellekt yangiliklari va tahlillari — o‘zbek tilidagi mustaqil nashr
+- Tavsifi: O‘zbekiston va jahondagi eng muhim sun’iy intellekt yangiliklari, amaliy qo‘llanmalar, neyrotarmoqlar tahlili va biznes tajribalarini sodda o‘zbek tilida muntazam yoritib boradi.
+- Imkoniyatlar: Yangiliklar, Biznes sharhlar, Amaliy qo‘llanmalar, Telegram integratsiya
+- Havola: https://ainoma.uz
+
+### Cubeo AI
+- Kategoriya: Enterprise sun’iy intellekt va RAG
+- Holat: Ishlamoqda
+- Yo‘nalishi: Korporativ bilimlar bazasi va RAG platformasi
+- Tavsifi: Kompaniyaning ichki hujjatlari, texnik bazalari va qoidalari bilan xavfsiz ishlaydigan xalqaro B2B platforma. Xodimlar va mijozlarga faqat sizning manbalaringizga asoslangan javob beruvchi korporativ yordamchilar va analitika tizimi.
+- Imkoniyatlar: Korporativ RAG, Vektor baza, Ma’lumotlar maxfiyligi, Xalqaro platforma
+- Havola: https://cubeo.ai
+
+### KashfStart
+- Kategoriya: Startaplar va akselerator
+- Holat: Dastur
+- Yo‘nalishi: Sun’iy intellekt g‘oyasini 14–30 kunda ishlaydigan MVP’ga aylantirish dasturi
+- Tavsifi: O‘zbekistondagi tashabbuskorlar va korxonalar uchun: g‘oyani 14–30 kun ichida ishlaydigan mahsulotga aylantiramiz, bozorga chiqish rejasini tuzamiz va birinchi B2B mijozlar bilan sinov loyihalarini yo‘lga qo‘yamiz.
+- Imkoniyatlar: Tezkor MVP, Bozorga chiqish, G‘oyani sinash, B2B pilotlar
+- Havola: https://gptify.uz/loyihalarimiz/#kashfstart
+- Demo so‘rash: https://gptify.uz/?mahsulot=kashfstart#gptify-contact
+
+### Prompt Ustaxonasi
+- Kategoriya: Bepul vosita
+- Holat: Bepul
+- Yo‘nalishi: O‘zbek tilidagi interaktiv prompt generatori
+- Tavsifi: ChatGPT, Claude va Gemini uchun professional darajadagi promptlarni bir necha soniyada tuzib beradi. Biznes, marketing, kopirayting, tahlil va kod yozish uchun tayyor andozalar.
+- Imkoniyatlar: Interaktiv generator, O‘zbek tili, Prompt muhandisligi, Bepul va ochiq
+- Havola: https://gptify.uz/prompt-ustaxonasi/
+
+## 4. GPTify Akademiya kurslari katalogi
+
+Manba sahifasi: https://gptify.uz/akademiya/
+- Ro‘yxatdan o‘tish: Korporativ yoki individual formatda murojaat shakli orqali (narx kelishuv asosida).
+
+### AI bilan Biznesni Quring va Ishga Tushiring
+- Yo‘nalish: Biznes & Startap
+- Tavsifi: G‘oyani tekshirishdan tortib, MVP qurish, brending, avtomatlashtirilgan savdo va AI vositalari orqali biznesni 0 dan ishga tushirish.
+- Bozor tahlili va biznes modelni AI bilan tekshirish
+- No-Code va ChatGPT yordamida MVP tayyorlash
+- Avtomatlashtirilgan Go-To-Market savdo tizimi
+- Murojaat: https://gptify.uz/akademiya/#gptify-contact
+
+### Savdo va Mijozlar Bilan Ishlash Uchun AI
+- Yo‘nalish: Savdo (Sales)
+- Tavsifi: B2B mijozlarni tezkor o‘rganish, muzokaralarga ssenariy tuzish, moslashtirilgan tijorat takliflari va CRM qaydlarini avtomatlashtirish.
+- Mijoz kompaniyasi haqida 2 daqiqada chuqur dosye olish
+- Har bir mijozga moslashtirilgan tijorat taklifi (KP)
+- E’tirozlar bilan ishlash va muzokara ssenariylari
+- Murojaat: https://gptify.uz/akademiya/#gptify-contact
+
+### Buxgalteriya va Moliya Uchun AI
+- Yo‘nalish: Buxgalteriya & Moliya
+- Tavsifi: Excel formulalari, 1C va moliyaviy hisobotlarni tezkor tahlil qilish, invoyslar va xarajatlar auditini avtomatlashtirish.
+- Murakkab Excel jadvallari va formulalarini AI bilan avtomatlashtirish
+- Katta moliyaviy ma’lumotlar tahlili va xatoliklarni aniqlash
+- Birlamchi hujjatlar, invoys va aktlarni qayta ishlashni tezlashtirish
+- Murojaat: https://gptify.uz/akademiya/#gptify-contact
+
+### Marketing va Ijtimoiy Tarmoqlar Uchun AI
+- Yo‘nalish: Marketing
+- Tavsifi: Raqobatchilar tahlili, maqsadli auditoriyaga mos kampaniyalar, kontent taqvimi, reklama kopiraytingi va natijalar auditi.
+- Bir oylik to‘liq kontent rejasini 1 soatda tuzish
+- Yuqori konversiyali reklama matnlari va sarlavhalar
+- Raqobatchilar va auditoriya xatti-harakatlarini tahlil qilish
+- Murojaat: https://gptify.uz/akademiya/#gptify-contact
+
+### Ofis, Boshqaruv va Hujjatlar Uchun AI
+- Yo‘nalish: Ofis & Unumdorlik
+- Tavsifi: Uchrashuv audio yozuvidan topshiriqlar ajratish, hisobotlar, xizmat xatlari, taqdimotlar va ichki bilim bazasi bilan ishlash.
+- 1 soatlik majlis audiosidan tayyor bayonnoma va vazifalar
+- Katta PDF va Excel hisobotlarini bir zumda tahlil qilish
+- Xizmat xatlari va rasmiy javoblarni tayyorlash
+- Murojaat: https://gptify.uz/akademiya/#gptify-contact
+
+### Sun’iy Intellekt Asoslari va Savodxonlik
+- Yo‘nalish: Asoslar
+- Tavsifi: AI modellari qanday ishlashi, qayerda eng yuqori foyda keltirishi, cheklovlari, xavfsizlik va axborot maxfiyligi qoidalari.
+- ChatGPT, Claude, Gemini modellarining farqlari
+- Xavfsiz foydalanish va shaxsiy ma’lumotlarni himoyalash
+- Ishda sun’iy intellekt vositalarini to‘g‘ri tanlash
+- Murojaat: https://gptify.uz/akademiya/#gptify-contact
+
+### Professional Prompt Engineering & Unumdorlik
+- Yo‘nalish: Prompting
+- Tavsifi: AIdan aniq natija olish formulalari, ko‘p bosqichli promptlar, rol berish texnikasi va kundalik ishni tezlashtirish.
+- Aniq, xatosiz javob olish uchun universal freymvorklar
+- Ko‘p bosqichli mantiqiy promptlar zanjiri (Chain-of-thought)
+- Shaxsiy ish promptlari va Custom Instructions kutubxonasi
+- Murojaat: https://gptify.uz/akademiya/#gptify-contact
+
+### Dizayn, Tasvir va Video Generatsiyasi Uchun AI
+- Yo‘nalish: Dizayn, Tasvir & Video
+- Tavsifi: Dizaynerlar, marketologlar va ijodkorlar uchun Midjourney, Flux, Kling, Runway Gen-3 va Photoshop AI yordamida professional vizual kontent va reklama roliklari ishlab chiqish.
+- Midjourney v6 & Flux: Fotorealistik dizaynlar, mahsulot renderlari va brending
+- Kling AI & Runway Gen-3: Kinematografik reklama videolari, harakat va animatsiya
+- Photoshop Generative Fill & ElevenLabs: Professional montaj va diktor ovozi
+- Murojaat: https://gptify.uz/akademiya/#gptify-contact
+
+### AI Yordamida Tasvir va Grafika Generatsiyasi
+- Yo‘nalish: Ijodiy AI
+- Tavsifi: Midjourney, DALL-E va Flux orqali brend vizuallari, bannerlar, mahsulot tasvirlari va fotorealistik renderlar ishlab chiqish.
+- Midjourney v6: parametrlar, yorug‘lik va uslub boshqaruvi
+- Mahsulot fotosessiyasini studiyasiz AI orqali tayyorlash
+- Reklama bannerlari va ijtimoiy tarmoq vizuallari
+- Murojaat: https://gptify.uz/akademiya/#gptify-contact
+
+### AI Yordamida Video va Animatsiya Ishlab Chiqish
+- Yo‘nalish: Video AI
+- Tavsifi: Kling, Runway, HeyGen yordamida ssenariydan to‘liq reklama videolari, avatarli roliklar va dinamik Reels/Shorts ishlab chiqarish.
+- Kling AI va Runway Gen-3 orqali kinemotografik videolar
+- HeyGen orqali AI spikerli taqdimot va reklama roliklari
+- ElevenLabs bilan professional audio ovozlashtirish
+- Murojaat: https://gptify.uz/akademiya/#gptify-contact
+
+### Kontent Makerlar Uchun AI Studiya
+- Yo‘nalish: Kreatorlar
+- Tavsifi: Bitta g‘oyani matn, karusel, audio va video formatlarga aylantirish. Shaxsiy brend va blog yuritishni avtomatlashtirish tizimi.
+- 1 ta mavzudan 10 ta turli formatdagi kontent chiqarish
+- Instagram, Telegram va LinkedIn avtomatlashtirish
+- Shaxsiy uslub va ohangni (Tone of Voice) saqlab qolish
+- Murojaat: https://gptify.uz/akademiya/#gptify-contact
+
+### AI Agentlari va No-Code Avtomatlashtirish
+- Yo‘nalish: Avtomatlashtirish
+- Tavsifi: Mustaqil ishlovchi AI agentlar tuzish, Make / Zapier integratsiyalari, aqlli Telegram botlar va ichki CRM ulanishlari.
+- Make va OpenAI API orqali murakkab zanjirlar qurish
+- Mijozlar savollariga mustaqil javob beruvchi botlar
+- Ma’lumotlarni avtomatik jamlash va CRMga uzatish
+- Murojaat: https://gptify.uz/akademiya/#gptify-contact
+
+### Rahbarlar Uchun Korporativ AI Strategiyasi
+- Yo‘nalish: Rahbariyat
+- Tavsifi: Kompaniyada AIdan foydalanish yo‘l xaritasi (Roadmap), ROI hisoblash, xatarlarni boshqarish va jamoani tayyorlash.
+- AI investitsiyasining aniq foydasini (ROI) hisoblash
+- Xavflar, maxfiylik va qonuniy talablarni boshqarish
+- Kompaniya ichida AI madaniyatini shakllantirish
+- Murojaat: https://gptify.uz/akademiya/#gptify-contact
+
+## 5. Interaktiv LMS platformasi va o‘quv dasturlari
+
+Manba sahifasi: https://gptify.uz/app/
+- Kirish narxi: Ochiq onlayn modullar hamjamiyat uchun bepul (ochiq kirish).
+
+### LMS Kurs: Sun'iy Intellekt Asoslari (Ochiq va bepul)
+- **1-Modul: AI Anatomiyasi & Fikrlash**
+  - 1.1. LLM qanday fikrlaydi? (GPT vs Claude vs Gemini vs Fikrlovchi Modellar)
+  - 1.2. Tokenlar, xotira va Context Window
+  - 1.3. Maxfiylik: Korporativ ma'lumotlarni himoyalash
+- **2-Modul: Oltin Formula: Prompt Muhandisligi**
+  - 2.1. Oltin Formula: ROL + KONTEKST + VAZIFA + FORMAT
+  - 2.2. Few-Shot va Chain-of-Thought texnikasi
+  - 2.3. Meta-Prompting: AI orqali prompt yozdirish
+- **3-Modul: Har Bir Vazifa Uchun To'g'ri Vosita**
+  - 3.1. Matn va Qidiruv: ChatGPT vs Claude vs Perplexity
+  - 3.2. Taqdimot va Vizual: Gamma App va Canva
+  - 3.3. Ovoz va Tahrir: ElevenLabs va Descript
+- **4-Modul: AI'ni Ish va Daromadga Aylantirish**
+  - 4.1. 15 Daqiqalik Odat: Ertalab, Kunduzi, Kechqurun
+  - 4.2. Xizmatlarni 10x Tezlashtirish: SMM & Reels
+  - 4.3. Eyzenxauer Matritsasi: 10 Soat Tejash
+- **5-Modul: Yakuniy Loyiha & Rasmiy Sertifikat**
+  - 5.1. Shaxsiy AI Ishchi Tizimi (Portfolio Loyihasi)
+  - 5.2. Yakuniy Imtihon & Rasmiy Sertifikatni Olish!
+
+### LMS Kurs: AI Kontent Fabrikasi: Rasm, Video & Matn (Ochiq va bepul)
+- **1-Modul: AI Matn & Viral Ssenariylar**
+  - 1.1. O'zbekcha 'AI shabloni'dan qutulish: Claude va ChatGPT
+  - 1.2. 3 soniyalik 'Hook'lar va Reels ssenariylari jadvali
+  - 1.3. Sotuvchi Karusellar va Telegram postlari formulasi
+- **2-Modul: Bepul Professional Rasm Generatsiyasi**
+  - 2.1. Google Gemini (Imagen 3) bilan fotorealizm (0$ Midjourney)
+  - 2.2. Grok va Flux orqali brend vizuallari va mahsulot fotosessiyasi
+  - 2.3. ChatGPT (DALL-E 3) bilan to'g'ri yozuvli bannerlar
+  - 2.4. Barcha rasmlarda bitta qahramon va brend uslubini saqlash
+- **3-Modul: Taqdimot va Slaydlar (Canva & Gammasiz)**
+  - 3.1. Claude Artifacts: 1 daqiqada brauzerda animatsiyali slaydlar
+  - 3.2. ChatGPT + Marp / Markdown: 15 ta slaydni PowerPoint ga o'girish
+  - 3.3. B2B Tijoriy Taklif (Pitch Deck) va Mijoz taqdimotlari
+- **4-Modul: AI Video Kontent va Montaj**
+  - 4.1. Gemini Multimodal Video: Raqobatchilar videosini dekonstruksiya qilish
+  - 4.2. Rasmdan video (Image-to-Video): Kling va Luma bepul imkoniyatlari
+  - 4.3. CapCut Konveyeri: AI materiallarni telefonda 5 daqiqada yig'ish
+- **5-Modul: Monetizatsiya & Sertifikat**
+  - 5.1. Oyiga $300-$1000 lik SMM / Kontent xizmati ko'rsatish yo'l xaritasi
+  - 5.2. Yakuniy Portfolio Loyihasi & Malaka Sertifikati
+
+### Keyingi bosqichdagi ixtisoslashtirilgan LMS yo‘nalishlari (hozirda qulflangan)
+
+- **Professional Prompt Muhandisligi & Kontekst Tizimlari**: Korporativ System Prompts, Few-Shot va Chain-of-Thought arxitekturasi, Claude XML teglari, JSON strukturali ma'lumotlar, gallyutsinatsiyani 0 ga tushirish va B2B Enterprise Prompt Vault.
+- **B2B Savdo & Telegram AI Botlar**: Narx e'tirozlarini yopishga qaratilgan skriptlar, Telegram & Instagram AI savdo botlarini ulash (ManyChat), sovuq leadlarni isitish va AmoCRM ga avtomatik tushirish.
+- **Korporativ Avtomatlashtirish & n8n Workflows**: Kod yozmasdan biznes jarayonlarini avtomatlashtirish. n8n server, Webhooklar, Telegram + Google Sheets + OpenAI avtomatlashtirilgan tizimlari.
+- **Excel, 1C & Didox Moliya AI Tahlilchi**: Ulkan CSV va Excel jadvallarini AI orqali audit qilish, Didox elektron schyot-fakturalarini tekshirish, keshflou va daromad hisobotlarini avtomatlashtirish.
+- **Avtonom AI Agentlar (Multi-Agent Systems & RAG)**: MindStudio va Lindy platformalarida mustaqil ishlovchi agentlar, korxona ichki bilimlari (RAG) asosida ishlovchi aqlli yordamchilar qurish.
+
+### Korporativ B2B LMS va ofis vorkshoplari (Pullik)
+
+- **2-Kunlik Jonli Vorkshop (Toshkent)**: 15 tagacha xodim bilan ofisda amaliy mashg'ulot; Har bir xodimga o'z vazifasi bo'yicha tayyor AI bot o'rnatish; Rahbariyat uchun ROI & samaradorlik hisoboti (Narx Telegram yoki aloqa shakli orqali kelishiladi).
+- **Korporativ LMS Pass (1 Yillik)**: Barcha 14 ta modul va kelajakdagi yangilanishlarga to'liq kirish; Xodimlar reytingi va o'zlashtirishini nazorat qiluvchi Admin panel; GPTify Uzbekistan rasmiy tekshiriladigan sertifikatlari (Narx Telegram yoki aloqa shakli orqali kelishiladi).
+
+## 6. Prompt Ustaxonasi — bepul vosita va tayyor shablonlar
+
+Manba sahifasi: https://gptify.uz/prompt-ustaxonasi/
+- Narxi: Bepul, ro‘yxatdan o‘tish talab qilinmaydi.
+- Qo‘llab-quvvatlanadigan yo‘nalishlar: ChatGPT & Claude, Midjourney & Flux (Tasvir), Kling & Runway (Video), ElevenLabs (Audio)
+
+### Prompt shabloni: B2B Mijozga Tijorat Taklifi (KP)
+- Model va soha: ChatGPT · Savdo
+- Vazifasi: Mijoz kompaniyasi muammolarini hal qiluvchi, ishonch uyg‘otuvchi va rad etib bo‘lmas tijorat taklifi tuzish.
+- Havola: https://gptify.uz/prompt-ustaxonasi/
+
+### Prompt shabloni: AIDA/PAS Reklama Kopiraytingi
+- Model va soha: ChatGPT · Marketing
+- Vazifasi: E’tibor tortuvchi sarlavha, og‘riqli nuqtalar va to‘g‘ridan-to‘g‘ri harakatga chorlovchi sotuvchi post matni.
+- Havola: https://gptify.uz/prompt-ustaxonasi/
+
+### Prompt shabloni: Mahsulot Uchun Studiya Fotosessiyasi
+- Model va soha: Midjourney · Dizayn
+- Vazifasi: Minimalistik fon, tabiiy yorug‘lik va 8K fotorealistik sifatdagi reklama renderlari uchun prompt.
+- Havola: https://gptify.uz/prompt-ustaxonasi/
+
+### Prompt shabloni: 30 Sekundlik Reels/Shorts Ssenariysi
+- Model va soha: Kling · Video
+- Vazifasi: Birinchi 3 soniyadagi ilgak (Hook), vizual kadrlar tasviri va harakatlar ketma-ketligi bilan to‘liq rolik.
+- Havola: https://gptify.uz/prompt-ustaxonasi/
+
+### Prompt shabloni: Murakkab Excel / Google Sheets Formulalari
+- Model va soha: ChatGPT · Moliya
+- Vazifasi: XLOOKUP, SUMIFS va shartli hisob-kitoblarni avtomatik tuzuvchi va tushuntirib beruvchi yordamchi.
+- Havola: https://gptify.uz/prompt-ustaxonasi/
+
+### Prompt shabloni: Professional Diktor Ovozlashtirishi
+- Model va soha: ElevenLabs · Ovoz
+- Vazifasi: Pauzalar, hissiyot va intonatsiyani to‘g‘ri boshqaruvchi ovoz prompti va audio ssenariy.
+- Havola: https://gptify.uz/prompt-ustaxonasi/
+
+## 7. Sertifikatlar verifikatsiyasi
+
+Manba sahifasi: https://gptify.uz/verify/
+- Vazifasi: GPTify Academy bitiruvchilarining amaliy malaka sertifikatlarini seriya raqami bo‘yicha onlayn tekshirish (bepul).
+- Namunaviy yozuv `GPT-UZ-2026-9812A` (Amaliy Sun'iy Intellekt va B2B Avtomatlashtirish): https://gptify.uz/verify/GPT-UZ-2026-9812A/
+- Namunaviy yozuv `GPT-UZ-2026-CC77A` (AI Kontent Fabrikasi: Matn, Rasm, Video va Avtomatlashtirish): https://gptify.uz/verify/GPT-UZ-2026-CC77A/
+
+## 8. Rus tilidagi B2B bo‘limi (Русская версия)
+
+- B2B bosh sahifa: https://gptify.uz/ru/ — Корпоративные AI-тренинги и внедрение искусственного интеллекта для бизнеса
+- Loyihalar katalogi (RU): https://gptify.uz/ru/proekty/
+
+### 1. Корпоративные AI-тренинги
+- Описание: Практические воркшопы для команд. Обучаем сотрудников применять ChatGPT, Claude, Perplexity и визуальные нейросети для ускорения рутины.
+- Промпт-инжиниринг для B2B-задач
+- Автоматизация создания контента и отчетов
+- AI-ассистенты для клиентской поддержки
+- Официальные сертификаты с QR-проверкой
+
+### 2. AI-стратегия и консалтинг
+- Описание: Аудит бизнес-процессов компании. Определяем, в каких отделах внедрение AI принесет максимальный ROI, и составляем пошаговую дорожную карту.
+- Аудит рутинных операций компании
+- Расчет окупаемости и выбор моделей
+- Политика безопасности и этики использования AI
+- Индивидуальный план внедрения под ключ
+
+### 3. Автоматизация и AI-агенты
+- Описание: Разработка и внедрение автономных AI-агентов. Интеграция языковых моделей с CRM-системами (amoCRM, Bitrix24), мессенджерами и базами данных.
+- Автономные сценарии на базе n8n и Make
+- Умные AI-боты в Telegram для лидогенерации
+- RAG-системы на базе корпоративных знаний
+- Подключение локальных моделей без утечки данных
+
+## 9. Maxfiylik siyosati va aloqa
+
+Maxfiylik siyosati sahifasi: https://gptify.uz/maxfiylik/
+
+### 1. Umumiy qoidalar
+Ushbu Maxfiylik Siyosati GPTify platformasi ( gptify.uz / gptify.co ) orqali taqdim etiladigan B2B AI konsalting, treninglar, amaliy vositalar va ta’lim dasturlaridan foydalanishda shaxsiy ma’lumotlarni yig‘ish, qayta ishlash va himoya qilish tartibini belgilaydi. Biz foydalanuvchilarimizning shaxsiy daxlsizligini hurmat qilamiz hamda O‘zbekiston Respublikasining "Shaxsga doir ma’lumotlar to‘g‘risida" gi Qonuni va xalqaro axborot xavfsizligi standartlariga (shu jumladan GDPR tamoyillariga) qat’iy rioya qilamiz.
+
+### 2. Qanday maʼlumotlarni yig‘amiz?
+Biz faqat xizmat ko‘rsatish va aloqani ta’minlash uchun zarur bo‘lgan ma’lumotlarni to‘playmiz: Aloqa ma’lumotlari: Konsultatsiya formasida ixtiyoriy taqdim etilgan ism, telefon raqami, korporativ email va kompaniya nomi. Texnik ma’lumotlar: Brauzer turi, qurilma modeli, tashrif buyurilgan sahifalar, operatsion tizim va taxminiy geografik joylashuv (shahar darajasida). Analitika ma’lumotlari: Sayt tezligi va navigatsiyani takomillashtirish maqsadida Google Analytics (anonimlashtirilgan IP manzillar bilan).
+
+### 3. Maʼlumotlardan foydalanish maqsadlari
+To‘plangan ma’lumotlar faqat quyidagi maqsadlarda ishlatiladi: Foydalanuvchi so‘rovi bo‘yicha B2B AI konsalting va treninglar tashkil etish; Prompt Ustaxonasi, reyestr va bepul vositalar barqaror ishlashini ta’minlash; Mijozlar bilan shartnoma va tijoriy takliflar bo‘yicha xavfsiz aloqa o‘rnatish; Platformani texnik xatolardan himoya qilish va foydalanuvchi tajribasini oshirish.
+
+### 4. Axborot xavfsizligi va himoyasi
+GPTify foydalanuvchilarning shaxsiy ma’lumotlarini hech qachon uchinchi shaxslarga, reklama agentliklariga yoki tashqi marketpleyslarga sotmaydi, ijaraga bermaydi va oshkor qilmaydi. Forma orqali yuborilgan arizalar to‘g‘ridan-to‘g‘ri korporativ Google Apps Script va xavfsiz Telegram kanallari orqali mas’ul mutaxassisga yo‘naltiriladi va ochiq ma’lumotlar bazalarida saqlanmaydi.
+
+### 5. Kuki (Cookie) fayllari siyosati
+Cookie — bu sizning qurilmangizda saqlanadigan kichik matnli fayllar bo‘lib, ular saytning to‘g‘ri ishlashi va yuklanish tezligini oshirishga yordam beradi: Zaruriy kuki-fayllar: Sayt navigatsiyasi, til tanlovi va xavfsizlik seanslarini saqlash; Analitik kuki-fayllar: Qaysi amaliy vositalar va sahifalar ko‘proq foydalanilayotganini tahlil qilish uchun Google Analytics orqali anonim tarzda yig‘iladi. Siz istalgan vaqtda brauzeringiz sozlamalari orqali kuki-fayllarni o‘chirishingiz yoki bloklashingiz mumkin.
+
+### 6. Foydalanuvchi huquqlari
+Siz o‘zingiz haqingizdagi ma’lumotlar bo‘yicha quyidagi huquqlarga egasiz: Bizda qanday ma’lumotlaringiz saqlanayotganini bilish va nusxasini talab qilish; Noto‘g‘ri kiritilgan ma’lumotlarni to‘g‘rilash yoki o‘zgartirish; O‘z ma’lumotlaringizni tizimimizdan butunlay o‘chirib tashlashni so‘rash (Right to be forgotten); Aloqa va xabarnomalar olishdan istalgan paytda bosh tortish.
+
+### 7. Bog‘lanish va rekvizitlar
+Maxfiylik siyosati bo‘yicha savol, taklif yoki ma’lumotlarni o‘chirish bo‘yicha so‘rovlaringiz bo‘lsa, rasmiy kanallarimiz orqali murojaat qilishingiz mumkin: Rasmiy Email: team@gptify.co Telegram: @GPTify_uz_bot / @gptifyuz Ofislar: Berlin, Germaniya | Toshkent, O‘zbekiston
+
+### Aloqa ma’lumotlari
+
+- Elektron pochta: team@gptify.co
+- B2B aloqa shakli: https://gptify.uz/#gptify-contact
+- Telegram bot: https://t.me/GPTify_uz_bot
+- Telegram kanal: https://t.me/gptifyuz
+- Bosh ofis: Berlin, Germaniya
+- Vakolatxona: Toshkent, O‘zbekiston

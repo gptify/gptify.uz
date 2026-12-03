@@ -1,0 +1,40 @@
+# GPTify Uzbekistan
+
+> O‘zbekistondagi kompaniyalar va mutaxassislar uchun amaliy AI treninglar, konsalting va avtomatlashtirish tizimlari. Berlin va Toshkent yetakchiligi.
+
+English summary: Practical AI consulting, corporate training, interactive Uzbek AI courses, free prompt tools, and B2B automation systems by GPTify Uzbekistan (Berlin and Tashkent).
+
+GPTify Uzbekistan O‘zbekistondagi kompaniyalar, rahbarlar, mutaxassislar va startaplar uchun sun’iy intellekt (AI) konsalting, korporativ treninglar, amaliy o‘quv dasturlari va avtomatlashtirish tizimlarini taqdim etadi (Berlin bosh ofisi va Toshkent vakolatxonasi; o‘zbek va rus tillarida xizmatlar mavjud). Kirish va narx qoidalari: Prompt Ustaxonasi (`/prompt-ustaxonasi/`), LMS platformasidagi ochiq kurslar (`/app/`) va sertifikat tekshiruvi (`/verify/`) bepul; korporativ B2B treninglar, AI audit va agentlar joriy etish esa shartnoma asosida individual narxlanadi. Saytda reklama yoki hamkorlik (affiliate) to‘lovli havolalar mavjud emas; AINoma va Cubeo AI hamkorlikdagi mahsulotlar sifatida ko‘rsatilgan. Sertifikatlar oliy ta’lim diplomi emas, xususiy amaliy malaka hujjati bo‘lib, `/verify/` reyestri orqali tekshiriladi.
+
+## Asosiy sahifalar
+
+- [GPTify Uzbekistan — Sun’iy Intellektdan ish va biznesda amaliy foydalaning](https://gptify.uz/): O‘zbekistondagi kompaniyalar va mutaxassislar uchun amaliy AI treninglar, konsalting va avtomatlashtirish tizimlari. Berlin va Toshkent yetakchiligi.
+- [Sun’iy Intellekt Treninglari va B2B Yechimlar — GPTify Uzbekistan](https://gptify.uz/ai-trening-va-yechimlar/): Kompaniyalar uchun sun’iy intellekt joriy etish, korporativ treninglar, AI audit va maxsus avtomatlashtirilgan agentlar ishlab chiqish xizmatlari.
+- [Sun’iy intellekt loyihalarimiz — GPTify Uzbekistan](https://gptify.uz/loyihalarimiz/): GPTify ekotizimidagi 8 ta sun’iy intellekt mahsuloti: ServisBek, GPTify OS, MedPro24, EduPro24, AINoma, Cubeo AI, KashfStart va Prompt Ustaxonasi.
+- [GPTify Akademiya — Amaliy Sun’iy Intellekt Kurslari | GPTify Uzbekistan](https://gptify.uz/akademiya/): GPTify Akademiya — 13 ta amaliy sun’iy intellekt kursi. Biznes, savdo, marketing, moliya va dasturlashda AI vositalarini noldan professional darajagacha o‘rganing.
+- [Корпоративные AI-тренинги и внедрение искусственного интеллекта в Узбекистане | GPTify](https://gptify.uz/ru/): Практические корпоративные тренинги, внедрение AI-агентов и автоматизация бизнес-процессов для компаний в Ташкенте и Узбекистане. Экспертиза Берлин — Ташкент.
+- [Наши Проекты и AI-Экосистема — GPTify Uzbekistan](https://gptify.uz/ru/proekty/): Разработанные и партнерские продукты искусственного интеллекта GPTify: ServisBek (CRM для автосервисов), GPTify OS (автономные агенты), MedPro24, EduPro24, AINoma, Cubeo AI и Генератор промптов.
+
+## Vositalar va o‘quv platformasi
+
+- [Prompt Ustaxonasi — Professional AI Prompt Generator | GPTify Uzbekistan](https://gptify.uz/prompt-ustaxonasi/): ChatGPT, Claude, Midjourney, Kling va ElevenLabs uchun o‘zbek tilidagi bepul professional AI prompt generatori. G‘oyangizni aniq natija beruvchi promptga aylantiring. (Bepul)
+- [GPTify Academy (gptify.uz/app) — Amaliy Sun'iy Intellekt Kursi & B2B Trening](https://gptify.uz/app/): GPTify Academy interaktiv o‘quv kabineti: «Sun'iy Intellekt Asoslari» va «AI Kontent Fabrikasi» onlayn kurslari (hamjamiyat uchun bepul ochiq kirish).
+- [Sertifikatlar Reyestri va Verifikatsiya | GPTify Academy Uzbekistan](https://gptify.uz/verify/): GPTify Academy bitiruvchilarining rasmiy sertifikatlari va malaka hujjatlarini unikal seriya raqami orqali onlayn tekshirish xizmati. (Bepul)
+
+## Contact
+
+- Email: [team@gptify.co](mailto:team@gptify.co)
+- B2B murojaat shakli: [GPTify Uzbekistan Aloqa](https://gptify.uz/#gptify-contact)
+- Telegram bot: [GPTify Uzbekistan Bot](https://t.me/GPTify_uz_bot)
+- Telegram kanal: [GPTify Uzbekistan](https://t.me/gptifyuz)
+- Ofislar: Berlin, Germaniya (Bosh ofis) va Toshkent, O‘zbekiston (Rasmiy vakolatxona)
+
+## Optional
+
+- [To‘liq Markdown ma’lumotnoma (llms-full.txt)](https://gptify.uz/llms-full.txt): Barcha xizmatlar, loyihalar, Akademiya kurslari, LMS modullari, prompt shablonlari va maxfiylik qoidalarining to‘liq matni.
+- [Maxfiylik Siyosati | GPTify Uzbekistan](https://gptify.uz/maxfiylik/): GPTify Uzbekistan rasmiy maxfiylik siyosati, foydalanuvchi ma’lumotlari xavfsizligi, kuki-fayllar va shaxsiy daxlsizlik kafolatlari.
+- [GPTify Global](https://gptify.co): GPTify global bosh sahifasi.
+- [AINoma](https://ainoma.uz): Hamkorlikdagi o‘zbek tilidagi sun’iy intellekt yangiliklari portali.
+- [ServisBek](https://servisbek.uz): Avtoservis va texnik xizmat markazlari uchun CRM va Telegram mini-ilova.
+- [GPTify OS](https://gptify.si/): B2B jarayonlarni boshqaruvchi ko‘p agentli sun’iy intellekt tizimi.
+- [Cubeo AI](https://cubeo.ai): Hamkorlikdagi korporativ bilimlar bazasi va RAG platformasi.
